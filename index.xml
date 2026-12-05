@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Onde Quadre</title>
+      <link>https://maxfarnea.github.io</link>
+      <description>Ultime 10 note on Onde Quadre</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Onde Quadre</title>
+    <link>https://maxfarnea.github.io/</link>
+    <guid>https://maxfarnea.github.io/</guid>
+    <description><![CDATA[ Blog di Max Farnea su musica sperimentale, elettronica, circuit bending e autocostruzione. ]]></description>
+    <pubDate>Sat, 05 Dec 2026 20:29:44 GMT</pubDate>
+  </item><item>
+    <title>MPA, IL SECONDO KIT HIGHLY LIQUID</title>
+    <link>https://maxfarnea.github.io/20260430/mpa</link>
+    <guid>https://maxfarnea.github.io/20260430/mpa</guid>
+    <description><![CDATA[ Il secondo kit Highly Liquid: un adattatore MIDI che converte messaggi in segnali digitali e pilota potenziometri digitali. ]]></description>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>LIVE CODING, O QUANDO IL PROGRAMMA DIVENTA STRUMENTO</title>
+    <link>https://maxfarnea.github.io/20261119/live-coding</link>
+    <guid>https://maxfarnea.github.io/20261119/live-coding</guid>
+    <description><![CDATA[ Il live coding: eseguire musica scrivendo codice in diretta, davanti al pubblico, a schermo aperto. Il manifesto TOPLAP, algorave, Sonic Pi e i pattern generat ]]></description>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>MIDISPEAK, UNA PORTA MIDI PER IL GRILLO PARLANTE</title>
+    <link>https://maxfarnea.github.io/20260321/speak-and-spell</link>
+    <guid>https://maxfarnea.github.io/20260321/speak-and-spell</guid>
+    <description><![CDATA[ Un kit MIDI di autocostruzione, oggi scomparso, per aggiungere una porta MIDI al Grillo Parlante e triggerare parole e fonemi: la storia di un retrofit conservativo ]]></description>
+    <pubDate>Sat, 21 Mar 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>MIDIBOX 64, UNA CONTROL SURFACE CHE ASPETTA DI DIVENTARE ALTRO</title>
+    <link>https://maxfarnea.github.io/20251030/midibox64</link>
+    <guid>https://maxfarnea.github.io/20251030/midibox64</guid>
+    <description><![CDATA[ MIDIbox64 come control surface: 32 ingressi analogici, 32 digitali, 32 LED di feedback. Costruita nel 2006, nata per collegarci sensori, riadattata vent'anni dopo ]]></description>
+    <pubDate>Thu, 30 Oct 2025 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>MIDIBOX SID, IL CHIP DEL COMMODORE 64 IN UN SYNTH MIDI</title>
+    <link>https://maxfarnea.github.io/20250910/midibox-sid</link>
+    <guid>https://maxfarnea.github.io/20250910/midibox-sid</guid>
+    <description><![CDATA[ Il MOS 6581, il chip sonoro del Commodore 64, al comando di un microcontrollore: MIDIbox SID, il synth autocostruito nel 2006 sulla piattaforma MIDIbox. I regist ]]></description>
+    <pubDate>Wed, 10 Sep 2025 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>IRON SKY DIRECTOR&#039;S DIARY</title>
+    <link>https://maxfarnea.github.io/20240819/iron-sky-directors-diary</link>
+    <guid>https://maxfarnea.github.io/20240819/iron-sky-directors-diary</guid>
+    <description><![CDATA[ Ecco un altro 'avvistamento' della mia musica. Timo Vuorensola, il regista del film Iron Sky, ha usato la versione estesa di Contro il Mondo come commento sonor ]]></description>
+    <pubDate>Mon, 19 Aug 2024 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>COMPILATION SOCIAL DISTANCE</title>
+    <link>https://maxfarnea.github.io/20211227/compilation-social-distance</link>
+    <guid>https://maxfarnea.github.io/20211227/compilation-social-distance</guid>
+    <description><![CDATA[ mi sono accorto che un mio pezzo è stato inserito nel 2020 in una compilation di ]]></description>
+    <pubDate>Mon, 27 Dec 2021 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>MACCHINA HARMONIOSA, UN SEQUENCER MIDI GENERATIVO CON ARDUINO</title>
+    <link>https://maxfarnea.github.io/20170623/macchina-harmoniosa</link>
+    <guid>https://maxfarnea.github.io/20170623/macchina-harmoniosa</guid>
+    <description><![CDATA[ Macchina Harmoniosa è un sequencer/arpeggiatore MIDI generativo basato su Arduino, con pattern a due tracce, morphing realtime verso ventuno scale e autogenera ]]></description>
+    <pubDate>Fri, 23 Jun 2017 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>GUIDA COMPLETA AL CIRCUIT BENDING (WORKSHOP)</title>
+    <link>https://maxfarnea.github.io/20160712/guida-circuit-bending</link>
+    <guid>https://maxfarnea.github.io/20160712/guida-circuit-bending</guid>
+    <description><![CDATA[ Durante il Path Festival 2015 a Verona, ho tenuto un workshop sul circuit bending presso Interzona. ]]></description>
+    <pubDate>Tue, 12 Jul 2016 00:00:00 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
