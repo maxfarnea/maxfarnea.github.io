@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Onde Quadre</title>
+      <link>https://maxfarnea.github.io</link>
+      <description>Ultime 10 note on Onde Quadre</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Onde Quadre</title>
+    <link>https://maxfarnea.github.io/</link>
+    <guid>https://maxfarnea.github.io/</guid>
+    <description><![CDATA[ Blog di Max Farnea su musica sperimentale, elettronica, circuit bending e autocostruzione. ]]></description>
+    <pubDate>Thu, 10 Dec 2026 21:12:59 GMT</pubDate>
+  </item><item>
+    <title>Categorie</title>
+    <link>https://maxfarnea.github.io/categorie</link>
+    <guid>https://maxfarnea.github.io/categorie</guid>
+    <description><![CDATA[ Tutti i post di Onde Quadre raggruppati per categoria, in ordine alfabetico. ]]></description>
+    <pubDate>Thu, 10 Dec 2026 21:12:59 GMT</pubDate>
+  </item><item>
+    <title>LIVE CODING, O QUANDO IL PROGRAMMA DIVENTA STRUMENTO</title>
+    <link>https://maxfarnea.github.io/20261119/live-coding</link>
+    <guid>https://maxfarnea.github.io/20261119/live-coding</guid>
+    <description><![CDATA[ E' possibile 'suonare' dal vivo con un linguaggio di programmazione, scrivendo le istruzioni in diretta e proiettando lo schermo davanti al pubblico ]]></description>
+    <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>MPA, IL SECONDO KIT HIGHLY LIQUID</title>
+    <link>https://maxfarnea.github.io/20260430/mpa</link>
+    <guid>https://maxfarnea.github.io/20260430/mpa</guid>
+    <description><![CDATA[ Il secondo kit Highly Liquid: un adattatore MIDI che converte messaggi in segnali digitali e pilota potenziometri digitali. ]]></description>
+    <pubDate>Thu, 30 Apr 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>MIDISPEAK, UNA PORTA MIDI PER IL GRILLO PARLANTE</title>
+    <link>https://maxfarnea.github.io/20260321/speak-and-spell</link>
+    <guid>https://maxfarnea.github.io/20260321/speak-and-spell</guid>
+    <description><![CDATA[ Un kit MIDI di autocostruzione, oggi scomparso, per aggiungere una porta MIDI al Grillo Parlante e triggerare parole e fonemi: la storia di un retrofit conservativo ]]></description>
+    <pubDate>Sat, 21 Mar 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>MIDIBOX 64, UNA CONTROL SURFACE CHE ASPETTA DI DIVENTARE ALTRO</title>
+    <link>https://maxfarnea.github.io/20251030/midibox64</link>
+    <guid>https://maxfarnea.github.io/20251030/midibox64</guid>
+    <description><![CDATA[ MIDIbox64 come control surface: 32 ingressi analogici, 32 digitali, 32 LED di feedback. Costruita nel 2006, nata per collegarci sensori, riadattata vent'anni dopo ]]></description>
+    <pubDate>Thu, 30 Oct 2025 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>MIDIBOX SID, IL CHIP DEL COMMODORE 64 IN UN SYNTH MIDI</title>
+    <link>https://maxfarnea.github.io/20250910/midibox-sid</link>
+    <guid>https://maxfarnea.github.io/20250910/midibox-sid</guid>
+    <description><![CDATA[ Il MOS 6581, il chip sonoro del Commodore 64, al comando di un microcontrollore: MIDIbox SID, il synth autocostruito nel 2006 sulla piattaforma MIDIbox. I regist ]]></description>
+    <pubDate>Wed, 10 Sep 2025 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>IRON SKY DIRECTOR&#039;S DIARY</title>
+    <link>https://maxfarnea.github.io/20240819/iron-sky-directors-diary</link>
+    <guid>https://maxfarnea.github.io/20240819/iron-sky-directors-diary</guid>
+    <description><![CDATA[ Ecco un altro 'avvistamento' della mia musica. Timo Vuorensola, il regista del film Iron Sky, ha usato la versione estesa di Contro il Mondo come commento sonor ]]></description>
+    <pubDate>Mon, 19 Aug 2024 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>CREATIVE CODING CON BRUNO IMBRIZI</title>
+    <link>https://maxfarnea.github.io/20230710/canvas-sketch</link>
+    <guid>https://maxfarnea.github.io/20230710/canvas-sketch</guid>
+    <description><![CDATA[ Per trovare nuove sfide e stimoli in ambito di creative coding ho seguito un corso di Bruno Imbrizi ]]></description>
+    <pubDate>Mon, 10 Jul 2023 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>THE CODING TRAIN</title>
+    <link>https://maxfarnea.github.io/20221220/the-coding-train</link>
+    <guid>https://maxfarnea.github.io/20221220/the-coding-train</guid>
+    <description><![CDATA[ Io amo programmare ma avevo bisogno di qualcosa di creativo e stimolante, anche fine a se stesso, ma che mi facesse confrontare con scenari e problematiche che di solito non devo considerare ]]></description>
+    <pubDate>Tue, 20 Dec 2022 00:00:00 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
